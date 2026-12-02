@@ -168,7 +168,7 @@ const User = () => {
 
   if (error) return <p>Error: {error}</p>;
 
-  const baselineReading = Number(user?.oct01_26 ?? 0);
+  const baselineReading = Number(user?.dec01_26 ?? 0);
 
   function handleCalculate() {
     const parsedReading = Number.parseInt(currentReading, 10);
@@ -250,7 +250,7 @@ const User = () => {
             <tr>
               <td className={styles.td3}>
                 <p className={styles.p}></p>
-                <p className={styles.p}>Last reading - September 29, 2026</p>
+                <p className={styles.p}>Last reading - December 01, 2026</p>
               </td>
               <td className={styles.td3}>
                 <input
@@ -259,8 +259,8 @@ const User = () => {
                   }}
                   type="text"
                   id="info2"
-                  aria-label="September 29, 2026"
-                  value={user?.oct01_26 || ''}
+                  aria-label="December 01, 2026"
+                  value={user?.dec01_26 || ''}
                   readOnly
                 />
               </td>
@@ -268,7 +268,7 @@ const User = () => {
             <tr>
               <td className={styles.td3}>
                 <p className={styles.p}>
-                  Gallons used since September 29, 2026.
+                  Gallons used since December 01, 2026.
                 </p>
               </td>
               <td className={styles.td3}>
